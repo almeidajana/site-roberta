@@ -1,0 +1,88 @@
+/* 1. Variáveis */
+:root {
+  --cor-principal: #5B7A3E;  /* cor de destaque (botões) */
+  --cor-link: #4A6B2F;      /* cor de links */
+  --cor-texto: #232B1D;
+  --cor-fundo: #FAFBF9;
+  --cor-fundo-suave: #E5E6E3;
+  --fonte: 'Lora', Georgia ,serif;
+}
+
+/* 2. Base */
+* { box-sizing: border-box; }
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--cor-principal);
+  outline-offset: 2px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte);
+  font-size: 1.125rem;   /* 18px: confortável para leitura */
+  line-height: 1.6;
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+}
+
+a { color: var(--cor-link); }
+
+/* 3. Cabeçalho e menu (celular) */
+header {
+  padding: 1rem;
+  background: var(--cor-fundo-suave);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;   /* área de toque grande */
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* 4. Conteúdo */
+main { padding: 1rem; }
+
+h1 { font-size: 1.75rem; line-height: 1.2; text-transform: uppercase; }
+h2 { font-size: 1.4rem; }
+
+/* 5. Botão */
+.botao {
+  display: inline-block;
+  padding: 0.875rem 1.5rem;
+  background: var(--cor-principal);
+  color: var(--cor-fundo);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background: var(--cor-link);
+}
+
+/* 6. Rodapé */
+footer {
+  padding: 1rem;
+  background: var(--cor-fundo-suave);
+}
+
+/* 7. Tela maior (computador) */
+@media (min-width: 768px) {
+  main { max-width: 900px; margin: 0 auto; padding: 2rem; }
+  header { display: flex; justify-content: space-between; align-items: center; }
+}
