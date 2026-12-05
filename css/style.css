@@ -16,6 +16,26 @@ img {
   height: auto;
 }
 
+.foto-sobre {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto 1rem;
+  border-radius: 8px;
+}
+
+@media (min-width: 768px) {
+  .sobre-apresentacao {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .foto-sobre { max-width: 100%; margin: 0; }
+}
+
 a:focus-visible {
   outline: 3px solid var(--cor-principal);
   outline-offset: 2px;
