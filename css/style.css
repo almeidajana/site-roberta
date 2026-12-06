@@ -539,3 +539,45 @@ details[open] > p {
   from { opacity: 0; transform: translateY(-6px); }
   to   { opacity: 1; transform: none; }
 }
+
+.card-conteudo {
+  padding: 0;
+  overflow: hidden;   /* mantém os cantos arredondados na área do ícone */
+}
+
+.card-imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  font-size: 3rem;
+  color: var(--cor-fundo);
+  background: linear-gradient(135deg, var(--cor-principal), var(--cor-link));
+}
+
+.card-corpo { padding: 1rem 1.25rem 1.25rem; }
+
+.card-conteudo h2 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  text-align: left;
+}
+
+.etiqueta {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--cor-link);
+  background: var(--cor-fundo-suave);
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+}
+
+.meta {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+/* Cartões aparecem em sequência */
+.grade-conteudos .card:nth-child(2) { transition-delay: 0.1s; }
+.grade-conteudos .card:nth-child(3) { transition-delay: 0.2s; }
