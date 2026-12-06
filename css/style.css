@@ -106,3 +106,12 @@ footer {
   main { max-width: 900px; margin: 0 auto; padding: 2rem; }
   header { display: flex; justify-content: space-between; align-items: center; }
 }
+
+.contato-lista {
+  list-style: none;
+  padding: 0;
+}
+
+.contato-lista li {
+  margin-bottom: 1rem;
+}
