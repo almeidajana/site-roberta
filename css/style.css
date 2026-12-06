@@ -581,3 +581,53 @@ details[open] > p {
 /* Cartões aparecem em sequência */
 .grade-conteudos .card:nth-child(2) { transition-delay: 0.1s; }
 .grade-conteudos .card:nth-child(3) { transition-delay: 0.2s; }
+
+.artigo {
+  max-width: 70ch;
+  margin: 0 auto;
+}
+
+.artigo h1 {
+  text-transform: none;
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+}
+
+.artigo h2 {
+  margin-top: 2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--cor-fundo-suave);
+}
+
+.artigo p,
+.artigo li { max-width: none; }   /* a largura já é controlada pelo .artigo */
+
+.artigo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+.cta-artigo {
+  background: var(--cor-fundo-suave);
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.cta-artigo h2 {
+  margin-top: 0;
+  border-bottom: none;
+}
+
+.navegacao-textos {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+@media (min-width: 768px) {
+  .navegacao-textos { grid-template-columns: 1fr 1fr; }
+}
