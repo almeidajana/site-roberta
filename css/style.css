@@ -631,3 +631,80 @@ details[open] > p {
 @media (min-width: 768px) {
   .navegacao-textos { grid-template-columns: 1fr 1fr; }
 }
+
+.grade-contatos { margin: 2rem 0; }
+
+.card-contato {
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+}
+
+.card-contato i {
+  font-size: 2.5rem;
+  color: var(--cor-principal);
+  margin-bottom: 0.5rem;
+}
+
+.card-contato h2 {
+  font-size: 1.3rem;
+  margin: 0.25rem 0 0.5rem;
+  text-align: center;
+}
+
+.card-contato p { margin-inline: auto; }
+
+/* Destaque do WhatsApp */
+.card-destaque {
+  border: 2px solid var(--cor-principal);
+}
+
+.card-destaque .botao {
+  margin-top: 0.5rem;
+  pointer-events: none;   /* o cartão inteiro já é o link */
+}
+
+/* Passos */
+.passos {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  display: grid;
+  gap: 1rem;
+  counter-reset: passo;
+}
+
+.passos li {
+  counter-increment: passo;
+  background: #fff;
+  border: 1px solid var(--cor-fundo-suave);
+  border-radius: 10px;
+  padding: 1rem 1.25rem 1rem 4rem;
+  position: relative;
+}
+
+.passos li::before {
+  content: counter(passo);
+  position: absolute;
+  left: 1.25rem;
+  top: 1rem;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--cor-principal);
+  color: var(--cor-fundo);
+  font-weight: bold;
+}
+
+.passos h3 { margin: 0 0 0.25rem; }
+.passos p { margin: 0; }
+
+.titulo-centro,
+.centro { text-align: center; }
+
+@media (min-width: 768px) {
+  .grade-contatos { grid-template-columns: 1.4fr 1fr 1fr; }
+  .passos { grid-template-columns: repeat(3, 1fr); }
+}
