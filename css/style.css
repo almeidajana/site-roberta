@@ -115,3 +115,27 @@ footer {
 .contato-lista li {
   margin-bottom: 1rem;
 }
+
+.aviso {
+  background: var(--cor-fundo-suave);
+  border-left: 4px solid var(--cor-principal);
+  padding: 0.5rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.assinatura { font-style: italic; }
+
+.referencias {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+details {
+  margin-bottom: 0.75rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 0.5rem 0;
+}
