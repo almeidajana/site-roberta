@@ -6,15 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Serviços e perguntas frequentes | Roberta Liz</title>
     <meta name="description" content="Conheça os serviços de consultoria online de treinamento físico voltado à saúde.">
-    <link rel="stylesheet" href="css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-    <header>
-        <a href="index.html" class="logo">Roberta Liz</a>
+    <header id="topo">
+<a href="index.html" class="logo">
+  <img src="img/logo.png" alt="Roberta ensinando o marido a executar um exercício" class="foto-flutuante"></a>
         <nav aria-label="Menu principal">
             <a href="index.html">Início</a>
             <a href="sobre.html">Sobre</a>
@@ -26,74 +30,79 @@
     </header>
 
     <main>
-        <h1>Serviços</h1>
-        <p>Consultoria online de treinamento físico voltado à saúde. Valores e condições de contratação são apresentados
-            em uma conversa pelo WhatsApp.</p>
+  <h1>Serviços</h1>
+  <p>Consultoria online de treinamento físico voltado à saúde. Valores e condições de contratação são apresentados em uma conversa pelo WhatsApp.</p>
+<section class="contorna revelar">
+  <img src="img/foto-servicos-1.jpg" alt="Descrição simples da foto" class="foto foto-natural foto-flutuante foto-esquerda" width="800" height="600">
+  <h2>Avaliação inicial</h2>
+  <ul>
+    <li><strong>Anamnese e triagem de saúde:</strong> mapeamento da sua rotina, histórico de treinos, lesões
+      e nível de prontidão física, para orientar a prescrição com atenção à segurança e às necessidades
+      individuais.</li>
+    <li><strong>Avaliação antropométrica guiada:</strong> análise da composição corporal por fotos
+      padronizadas e medidas, com guia prático de como fazer em casa.</li>
+    <li><strong>Análise de movimento por vídeo:</strong> avaliação de exercícios-chave gravados por você,
+      para identificar padrões de movimento, dificuldades de execução e possíveis assimetrias, e ajustar a
+      técnica antes mesmo de começar.</li>
+    <li><strong>Relatório individual e devolutiva ao vivo (30 min):</strong> relatório por escrito e chamada
+      de vídeo individual para explicar os resultados, alinhar metas reais e traçar o plano de ação do
+      primeiro ciclo.</li>
+  </ul>
+</section>
 
-        <section>
-            <h2>Avaliação inicial</h2>
-            <ul>
-                <li><strong>Anamnese e triagem de saúde:</strong> mapeamento da sua rotina, histórico de treinos, lesões
-                    e nível de prontidão física, para orientar a prescrição com atenção à segurança e às necessidades
-                    individuais.</li>
-                <li><strong>Avaliação antropométrica guiada:</strong> análise da composição corporal por fotos
-                    padronizadas e medidas, com guia prático de como fazer em casa.</li>
-                <li><strong>Análise de movimento por vídeo:</strong> avaliação de exercícios-chave gravados por você,
-                    para identificar padrões de movimento, dificuldades de execução e possíveis assimetrias, e ajustar a
-                    técnica antes mesmo de começar.</li>
-                <li><strong>Relatório individual e devolutiva ao vivo (30 min):</strong> relatório por escrito e chamada
-                    de vídeo individual para explicar os resultados, alinhar metas reais e traçar o plano de ação do
-                    primeiro ciclo.</li>
-            </ul>
-        </section>
+  <section class="bloco-foto invertido centralizado revelar">
+    <img src="img/foto-servicos-5.jpg" alt="Roberta orientando um exercício com faixa elástica" class="foto foto-natural" width="800" height="600" loading="lazy">
+    <div>
+      <h2>Planos de acompanhamento</h2>
+      <p>Do acompanhamento pelo app às aulas individuais ao vivo, há um formato para cada rotina. Valores e condições são apresentados pelo WhatsApp.</p>
+    </div>
+  </section>
+  <div class="grade grade-planos">
+    <article class="card">
+      <h3>Essencial (App)</h3>
+      <p>Direção técnica contínua, com autonomia na sua rotina.</p>
+      <ul>
+        <li>Treinos programados no app, com ajuste a cada 4 a 6 semanas</li>
+        <li>Reavaliação a cada 8 a 12 semanas</li>
+        <li>Suporte via WhatsApp em horário comercial</li>
+      </ul>
+    </article>
 
-        <section>
-            <h2>Planos de acompanhamento</h2>
+    <article class="card">
+      <h3>Acompanhado (Híbrido)</h3>
+      <p>Equilíbrio entre autonomia no app e proximidade periódica.</p>
+      <ul>
+        <li>Tudo do plano Essencial</li>
+        <li>Check-in quinzenal de acompanhamento</li>
+        <li>1 aula individual ao vivo por mês, por videochamada</li>
+      </ul>
+    </article>
 
-            <article>
-                <h3>Essencial (App)</h3>
-                <p>Direção técnica contínua, com autonomia na sua rotina.</p>
-                <ul>
-                    <li>Treinos programados no app, com ajuste a cada 4 a 6 semanas</li>
-                    <li>Reavaliação a cada 8 a 12 semanas</li>
-                    <li>Suporte via WhatsApp em horário comercial</li>
-                </ul>
-            </article>
+    <article class="card">
+      <h3>Individual ao vivo (1x por semana)</h3>
+      <p>Orientação em tempo real, com encontro semanal dedicado.</p>
+      <ul>
+        <li>1 aula individual por semana, por videochamada</li>
+        <li>Acesso completo ao app para treinos complementares</li>
+      </ul>
+    </article>
 
-            <article>
-                <h3>Acompanhado (Híbrido)</h3>
-                <p>Equilíbrio entre autonomia no app e proximidade periódica.</p>
-                <ul>
-                    <li>Tudo do plano Essencial</li>
-                    <li>Check-in quinzenal de acompanhamento</li>
-                    <li>1 aula individual ao vivo por mês, por videochamada</li>
-                </ul>
-            </article>
+    <article class="card">
+      <h3>Individual ao vivo (2x por semana)</h3>
+      <p>Acompanhamento próximo e frequente ao longo da semana.</p>
+      <ul>
+        <li>2 aulas individuais por semana, por videochamada</li>
+        <li>Acesso completo ao app para os demais dias</li>
+      </ul>
+    </article>
+  </div>
 
-            <article>
-                <h3>Individual ao vivo (1x por semana)</h3>
-                <p>Orientação em tempo real, com encontro semanal dedicado.</p>
-                <ul>
-                    <li>1 aula individual por semana, por videochamada</li>
-                    <li>Acesso completo ao app para treinos complementares</li>
-                </ul>
-            </article>
+  <p>Os planos Individual ao vivo também têm treinos estruturados no app, com ajuste a cada 4 a 6 semanas, reavaliação a cada 8 a 12 semanas e suporte via WhatsApp em horário comercial.</p>
 
-            <article>
-                <h3>Individual ao vivo (2x por semana)</h3>
-                <p>Acompanhamento próximo e frequente ao longo da semana.</p>
-                <ul>
-                    <li>2 aulas individuais por semana, por videochamada</li>
-                    <li>Acesso completo ao app para os demais dias</li>
-                </ul>
-            </article>
-
-            <p>Os planos Individual ao vivo também têm treinos estruturados no app, com ajuste a cada 4 a 6 semanas,
-                reavaliação a cada 8 a 12 semanas e suporte via WhatsApp em horário comercial.</p>
-
-            <a class="botao" href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20planos."
-                target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
-        </section>
+  <div class="botao-centro">
+    <a class="botao" href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20planos." target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+  </div>
+</section>
 
         <section id="perguntas-frequentes">
             <h2>Perguntas frequentes</h2>
@@ -117,22 +126,66 @@
         </section>
     </main>
 
-    <footer>
-        <ul>
-            <li>
-                <a href="https://wa.me/5534999197999" target="_blank" rel="noopener">WhatsApp</a>
-            </li>
-            <li>
-                <a href="https://www.instagram.com/robertalizqs/" target="_blank" rel="noopener">Instagram
-                    @robertalizqs</a>
-            </li>
-            <li>
-                <a href="mailto:robertaliz.saude@gmail.com">robertaliz.saude@gmail.com</a>
-            </li>
-        </ul>
-        <p><small>Este site tem caráter informativo e não substitui avaliação médica ou profissional individual.</small>
-        </p>
-    </footer>
+<footer class="rodape">
+  <div class="rodape-colunas">
+    <section>
+      <h2>Contato</h2>
+      <ul class="rodape-contatos">
+        <li>
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <a href="https://wa.me/5534999197999" target="_blank" rel="noopener">(34) 9 9919-7999</a>
+        </li>
+        <li>
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <a href="mailto:robertaliz.saude@gmail.com">robertaliz.saude@gmail.com</a>
+        </li>
+        <li>
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          <a href="https://www.instagram.com/robertalizqs/" target="_blank" rel="noopener">@robertalizqs</a>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Roberta Liz</h2>
+      <p>Professora de Educação Física, com foco em treinamento físico voltado à saúde, funcionalidade e longevidade. Consultoria online.</p>
+    </section>
+
+    <section>
+      <h2>Redes sociais</h2>
+      <ul class="rodape-redes">
+        <li>
+          <a href="https://www.instagram.com/robertalizqs/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/5534999197999" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:robertaliz.saude@gmail.com" aria-label="E-mail">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="rodape-aviso"><small>Este site tem caráter informativo e não substitui avaliação médica ou profissional individual.</small></p>
+
+  <div class="rodape-base">
+      <p>© 2026 Roberta Liz | CREF-MG 015618-G | Site desenvolvido por Janaina Almeida</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Vim%20pelo%20site." class="flutuante-whatsapp" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+<a href="#topo" class="voltar-topo" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+</a>
 </body>
 
 </html>

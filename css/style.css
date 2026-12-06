@@ -23,6 +23,7 @@ img {
   height: auto;
   margin: 0 auto 1rem;
   border-radius: 8px;
+  max-width: 100%; margin: 0; 
 }
 
 @media (min-width: 768px) {
@@ -32,8 +33,6 @@ img {
     gap: 2rem;
     align-items: start;
   }
-
-  .foto-sobre { max-width: 100%; margin: 0; }
 }
 
 a:focus-visible {
@@ -72,6 +71,10 @@ nav a {
 nav {
   display: flex;
   flex-wrap: wrap;
+  font-size: 1.4rem;
+  justify-content: center;    /* centraliza na horizontal */
+  align-items: center;        /* centraliza na vertical */
+  gap: 0.25rem;
 }
 
 /* 4. Conteúdo */
@@ -96,10 +99,115 @@ h2 { font-size: 1.4rem; }
 }
 
 /* 6. Rodapé */
-footer {
-  padding: 1rem;
-  background: var(--cor-fundo-suave);
+/* Rolagem suave até o topo */
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
+
+/* 8. Rodapé */
+.rodape {
+  background: var(--cor-texto);
+  color: var(--cor-fundo);
+  margin-top: 2rem;
+}
+
+.rodape a { color: #CFE3B8; }
+.rodape a:hover { color: #ffffff; }
+.rodape a:focus-visible { outline-color: #ffffff; }
+
+.rodape-colunas {
+  display: grid;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.rodape h2 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  margin: 0 0 0.75rem;
+}
+
+.rodape ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.rodape-contatos li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.rodape-redes {
+  display: flex;
+  gap: 1rem;
+}
+
+.rodape-redes a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #CFE3B8;
+  border-radius: 50%;
+  font-size: 1.25rem;
+}
+
+.rodape-aviso {
+  text-align: center;
+  margin: 0;
+  padding: 0 1rem 1.5rem;
+}
+
+.rodape-base {
+  background: #1A2015;
+  text-align: center;
+  padding: 1rem 4.5rem 1rem 1rem;  /* espaço à direita para os botões flutuantes */
+  font-size: 0.95rem;
+}
+
+.rodape-base p { margin: 0; }
+
+@media (min-width: 768px) {
+  .rodape-colunas { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Botões flutuantes */
+.flutuante-whatsapp,
+.voltar-topo {
+  position: fixed;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.flutuante-whatsapp {
+  bottom: 5rem;
+  background: #128C7E;
+  border-radius: 50%;
+  font-size: 1.8rem;
+}
+
+.voltar-topo {
+  bottom: 1rem;
+  background: var(--cor-principal);
+  border-radius: 8px;
+}
+
+.flutuante-whatsapp:hover,
+.voltar-topo:hover { background: var(--cor-link); }
 
 /* 7. Tela maior (computador) */
 @media (min-width: 768px) {
@@ -138,4 +246,296 @@ summary {
   cursor: pointer;
   font-weight: bold;
   padding: 0.5rem 0;
+}
+
+.logo {
+  display: inline-block;
+  line-height: 0; 
+}
+
+.logo-img {
+  width: clamp(160px, 50vw, 300px);
+  height: auto;
+}
+
+/* Destaque principal */
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  background: var(--cor-fundo-suave);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); }
+
+.hero-foto {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Grades de cartões */
+.grade {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--cor-fundo-suave);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+
+.card h3 { margin-top: 0; }
+
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: var(--cor-texto);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Faixa de credibilidade */
+.faixa {
+  background: var(--cor-principal);
+  color: var(--cor-fundo);
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 2.5rem 0;
+}
+
+.faixa ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Chamada final */
+.chamada {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .hero { grid-template-columns: 1.2fr 1fr; padding: 2.5rem; }
+  .grade { grid-template-columns: repeat(3, 1fr); }
+  .faixa ul { grid-template-columns: repeat(3, 1fr); }
+}
+
+.secao-cards h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;   /* espaço entre o título e os cartões */
+}
+
+.foto-como-trabalho {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+nav a {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;                      /* começa no centro */
+  bottom: 0.2rem;
+  width: 0;
+  height: 2px;
+  background: var(--cor-principal);
+  transition: left 0.3s ease, width 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--cor-principal);
+}
+
+nav a:hover::after,
+nav a:focus-visible::after,
+nav a[aria-current="page"]::after {
+  left: 0.75rem;                  /* iguala ao padding lateral do link */
+  width: calc(100% - 1.5rem);
+}
+
+.foto {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+}
+
+.foto-natural {
+  aspect-ratio: auto;   /* mantém a proporção original da foto */
+  height: auto;
+  object-fit: contain;
+  width: 70%
+}
+
+.bloco-foto {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;      /* a foto fica no topo, alinhada ao começo do texto */
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .bloco-foto { grid-template-columns: 1fr 1fr; }
+  .bloco-foto.invertido { grid-template-columns: 1fr 1fr; }
+  .bloco-foto.invertido .foto { order: 2; }
+}
+
+/* Texto contornando a foto */
+.contorna {
+  display: flow-root;   /* faz a seção "abraçar" a foto flutuante */
+  margin-bottom: 2.5rem;
+}
+
+.foto-flutuante {
+  width: 100%;          /* no celular: foto em cima, largura total */
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .foto-flutuante {
+    float: right;                  /* foto à esquerda, texto à direita e embaixo */
+    width: 50%;
+    max-width: 600px;
+    margin: 0 1.5rem 1rem 0;      /* espaço à direita e embaixo da foto */
+  }
+}
+
+@media (min-width: 768px) {
+  .foto-invertida {
+    float: left;                  /* foto à esquerda, texto à direita e embaixo */
+    width: 50%;
+    max-width: 600px;
+    margin: 0 1.5rem 1rem 0;      /* espaço à direita e embaixo da foto */
+  }
+}
+
+.botao-centro {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.card ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .grade-planos { grid-template-columns: repeat(2, 1fr); }
+}
+
+.contorna {
+  display: flow-root;
+  margin-bottom: 2.5rem;
+}
+
+.foto-flutuante {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .grade-planos { grid-template-columns: repeat(2, 1fr); }
+
+  .foto-flutuante {
+    float: right;
+    width: 40%;
+    max-width: 380px;
+    margin: 0 0 1rem 1.5rem;
+  }
+
+  .foto-flutuante.foto-esquerda {
+    float: left;
+    margin: 0 1.5rem 1rem 0;
+  }
+}
+
+.contorna ul {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.bloco-foto.centralizado {
+  align-items: center;
+}
+
+details {
+  border-bottom: 1px solid var(--cor-fundo-suave);
+  transition: background-color 0.25s ease;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 0.75rem 0.5rem;
+  list-style: none;              /* tira o triângulo padrão */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: color 0.25s ease, padding-left 0.25s ease;
+}
+
+summary::-webkit-details-marker { display: none; }   /* Safari e Chrome antigos */
+
+/* Setinha própria */
+summary::after {
+  content: "";
+  flex-shrink: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-right: 2px solid var(--cor-principal);
+  border-bottom: 2px solid var(--cor-principal);
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse ou focar com o teclado */
+summary:hover,
+summary:focus-visible {
+  color: var(--cor-principal);
+  padding-left: 1rem;
+}
+
+details:hover { background: var(--#F1F2EF); }
+
+/* Setinha gira quando abre */
+details[open]:not(.fechando) > summary::after {
+  transform: rotate(-135deg);
+}
+
+/* Resposta aparece suavemente */
+details[open] > p {
+  animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: none; }
 }

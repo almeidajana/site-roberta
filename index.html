@@ -6,15 +6,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Educação Física, saúde e longevidade | Roberta Liz</title>
   <meta name="description" content="Educação Física, saúde e longevidade com Roberta Liz">
-  <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-  <header>
-    <a href="index.html" class="logo">Roberta Liz</a>
+  <header id="topo">
+<a href="index.html" class="logo">
+  <img src="img/logo.png" alt="Roberta Liz - Página inicial" class="logo-img"></a>
     <nav aria-label="Menu principal">
       <a href="index.html">Início</a>
       <a href="sobre.html">Sobre</a>
@@ -25,38 +29,127 @@
     </nav>
   </header>
 
-  <main>
-    <section>
+<main>
+  <section class="hero">
+    <div class="hero-texto">
       <h1>Consultoria em treinamento físico e saúde</h1>
       <p>Força, saúde e autonomia para viver melhor.</p>
-      <a class="botao" href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank"
-        rel="noopener">Conversar pelo WhatsApp</a>
+      <a class="botao" href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+    </div>
+    <img src="img/foto-inicio.jpg" alt="Imagem de uma senhora idosa se exercitando com orientação da Roberta" class="hero-foto" width="800" height="600">
+  </section>
+
+  <section class="secao-cards revelar">
+    <h2>Para quem é</h2>
+    <div class="grade">
+      <div class="card">
+        <h3>Quem quer começar</h3>
+        <p>Para quem está parado há algum tempo e quer dar os primeiros passos com segurança.</p>
+      </div>
+      <div class="card">
+        <h3>Quem tem condições de saúde</h3>
+        <p>Para quem convive com hipertensão, obesidade ou outras condições e precisa de orientação individual.</p>
+      </div>
+      <div class="card">
+        <h3>Quem busca acompanhamento online</h3>
+        <p>Para quem prefere treinar no seu ritmo, com orientação profissional à distância.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao-cards revelar">
+    <h2>Conheça mais</h2>
+    <div class="grade">
+      <a class="card card-link" href="como-trabalho.html">
+        <h3>Como eu trabalho</h3>
+        <p>Da avaliação ao acompanhamento contínuo.</p>
+      </a>
+      <a class="card card-link" href="conteudos.html">
+        <h3>Conteúdos</h3>
+        <p>Textos sobre exercício e saúde, com fontes.</p>
+      </a>
+      <a class="card card-link" href="servicos.html">
+        <h3>Serviços</h3>
+        <p>Avaliação inicial e planos de acompanhamento.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="faixa revelar">
+    <ul>
+      <li>Formada pela UFU</li>
+      <li>16 anos de experiência</li>
+      <li>Pós em Treinamento Funcional e Grupos Especiais</li>
+    </ul>
+  </section>
+
+  <section class="chamada revelar">
+    <h2>Vamos conversar?</h2>
+    <p>Conte o seu momento e conheça as opções de acompanhamento.</p>
+    <a class="botao" href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-colunas">
+    <section>
+      <h2>Contato</h2>
+      <ul class="rodape-contatos">
+        <li>
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <a href="https://wa.me/5534999197999" target="_blank" rel="noopener">(34) 9 9919-7999</a>
+        </li>
+        <li>
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <a href="mailto:robertaliz.saude@gmail.com">robertaliz.saude@gmail.com</a>
+        </li>
+        <li>
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          <a href="https://www.instagram.com/robertalizqs/" target="_blank" rel="noopener">@robertalizqs</a>
+        </li>
+      </ul>
     </section>
 
     <section>
-      <h2>Conheça mais</h2>
-      <ul>
-        <li><a href="como-trabalho.html">Como eu trabalho</a></li>
-        <li><a href="conteudos.html">Conteúdos sobre exercício e saúde</a></li>
-        <li><a href="servicos.html">Serviços</a></li>
+      <h2>Roberta Liz</h2>
+      <p>Professora de Educação Física, com foco em treinamento físico voltado à saúde, funcionalidade e longevidade. Consultoria online.</p>
+    </section>
+
+    <section>
+      <h2>Redes sociais</h2>
+      <ul class="rodape-redes">
+        <li>
+          <a href="https://www.instagram.com/robertalizqs/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/5534999197999" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:robertaliz.saude@gmail.com" aria-label="E-mail">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </li>
       </ul>
     </section>
-  </main>
+  </div>
 
-  <footer>
-    <ul>
-      <li>
-        <a href="https://wa.me/5534999197999" target="_blank" rel="noopener">WhatsApp</a>
-      </li>
-      <li>
-        <a href="https://www.instagram.com/robertalizqs/" target="_blank" rel="noopener">Instagram @robertalizqs</a>
-      </li>
-      <li>
-        <a href="mailto:robertaliz.saude@gmail.com">robertaliz.saude@gmail.com</a>
-      </li>
-    </ul>
-    <p><small>Este site tem caráter informativo e não substitui avaliação médica ou profissional individual.</small></p>
-  </footer>
+  <p class="rodape-aviso"><small>Este site tem caráter informativo e não substitui avaliação médica ou profissional individual.</small></p>
+
+  <div class="rodape-base">
+    <p>© 2026 Roberta Liz | CREF-MG 015618-G | Site desenvolvido por Janaina Almeida</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5534999197999?text=Ol%C3%A1!%20Vim%20pelo%20site." class="flutuante-whatsapp" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+<a href="#topo" class="voltar-topo" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+</a>
 </body>
 
 </html>
